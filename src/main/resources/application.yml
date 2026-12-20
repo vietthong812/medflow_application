@@ -1,0 +1,23 @@
+spring:
+  application:
+    name: medflow-backend
+  profiles:
+    active: local
+medflow:
+    booking:
+        hold-minutes: 10
+        min-advance-minutes: 30
+        max-pending-appointments: 2
+        lock-stripes: 128
+    cache:
+        doctor-capacity: 50
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics,beans
+  endpoint:
+    health:
+      probes:
+        enabled: true
+      show-details: when-authorized

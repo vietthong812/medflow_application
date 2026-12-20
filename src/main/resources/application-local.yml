@@ -1,0 +1,7 @@
+medflow:
+  cache:
+    doctor-capacity: 3
+management:
+  endpoint:
+    health:
+      show-details: always
